@@ -1,0 +1,5 @@
+Este es un acto de demostración. Cada cambio en pantalla se ancla a una palabra hablada, nunca a un segundo fijo.
+
+Un reel se hace en {3|tres} pasos: el guion, la voz y la animación.
+
+¿Y si cambias la voz? Los tiempos se recalculan solos y todo sigue en su sitio.

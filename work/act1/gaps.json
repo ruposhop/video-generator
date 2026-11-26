@@ -1,0 +1,9 @@
+{
+  "lead_in": 0.3,
+  "tail": 1.8,
+  "between_paragraphs": 0.0,
+  "after": [
+    {"word": "fijo.", "seconds": 0.6, "why": "the intro settles before the steps"},
+    {"paragraph_end": 1, "seconds": 0.45, "why": "breath before the question"}
+  ]
+}

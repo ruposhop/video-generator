@@ -1,0 +1,2 @@
+# Keep LF everywhere: the tools write LF, and mixed endings make review-round diffs noisy.
+* text=auto eol=lf

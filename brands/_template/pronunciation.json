@@ -1,0 +1,815 @@
+{
+ "_doc": "House pronunciation lexicon (NAR-12). `pipeline.script` sends `spoken` to the voice for every plain token whose core (without punctuation) matches a key exactly; the screen still shows the key. status: approved = the user chose it by ear; as-is = heard by the user in a delivered cut with no remark (the voice already says it right); proposed = not yet heard by the user. `pipeline.pron lint` lists risky words in a script that are not here yet.",
+ "terms": {
+  "CEO": {
+   "spoken": "si-i-óu",
+   "status": "approved",
+   "note": "Said the English way (C-E-O). eleven_v4 read the bare acronym as Spanish letters, 'ce-e-o'. The user picked 'si-i-óu' from three samples (Black Saturday Gate 2b, L-051).",
+   "date": "2026-10-18"
+  },
+  "IA": {
+   "spoken": "í a",
+   "status": "approved",
+   "note": "Said as Spanish letters, I-A. eleven_v4 read the bare acronym as English 'ai-ei' / 'ea'. The user picked 'í a' from three samples (Black Saturday Gate 2b, L-051).",
+   "date": "2026-10-18"
+  },
+  "DeepSeek": {
+   "spoken": "DeepSeek",
+   "status": "as-is",
+   "note": "Black Saturday animatic",
+   "date": "2026-10-18"
+  },
+  "Hyperliquid": {
+   "spoken": "Hyperliquid",
+   "status": "as-is",
+   "note": "Black Saturday animatic",
+   "date": "2026-10-18"
+  },
+  "Black": {
+   "spoken": "Black",
+   "status": "as-is",
+   "note": "Black Saturday / Black Monday",
+   "date": "2026-10-18"
+  },
+  "Saturday": {
+   "spoken": "Saturday",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "Monday": {
+   "spoken": "Monday",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "token": {
+   "spoken": "token",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "tokens": {
+   "spoken": "tokens",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "dip": {
+   "spoken": "dip",
+   "status": "as-is",
+   "note": "Flagged as possibly 'deep'; the user heard the animatic and did not object.",
+   "date": "2026-10-18"
+  },
+  "setup": {
+   "spoken": "setup",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "rally": {
+   "spoken": "rally",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "contrarian": {
+   "spoken": "contrarian",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "Dell": {
+   "spoken": "Dell",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "Taiwan": {
+   "spoken": "Taiwan",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "Semiconductor": {
+   "spoken": "Semiconductor",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "ASML": {
+   "spoken": "ASML",
+   "status": "as-is",
+   "note": "Spanish letters (a-ese-eme-ele)",
+   "date": "2026-10-18"
+  },
+  "Lumentum": {
+   "spoken": "Lumentum",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "PIB": {
+   "spoken": "PIB",
+   "status": "as-is",
+   "date": "2026-10-18"
+  },
+  "PDF": {
+   "spoken": "PDF",
+   "status": "as-is",
+   "note": "Spanish letters (pe-de-efe)",
+   "date": "2026-10-18"
+  },
+  "HSBC": {
+   "spoken": "HSBC",
+   "status": "approved",
+   "note": "The voice's own reading (option 1 of: HSBC / hache ese be ce / eich es bi si), picked by the user by ear (HSBC reel Gate 2).",
+   "date": "2026-10-20"
+  },
+  "GPUs": {
+   "spoken": "GPUs",
+   "status": "approved",
+   "note": "The voice's own reading, option 1 of three, picked by the user by ear (HSBC reel Gate 2).",
+   "date": "2026-10-20"
+  },
+  "neocloud": {
+   "spoken": "neocloud",
+   "status": "approved",
+   "note": "The voice's own reading, option 1 of three, picked by the user by ear (HSBC reel Gate 2).",
+   "date": "2026-10-20"
+  },
+  "DM": {
+   "spoken": "di em",
+   "status": "approved",
+   "note": "Said the English way. Option 2 of: DM (voice's own) / di em / de eme, picked by the user by ear (HSBC reel Gate 2).",
+   "date": "2026-10-20"
+  },
+  "OpenAI": {
+   "spoken": "OpenAI",
+   "status": "approved",
+   "note": "The voice's own reading, option 1 of three, picked by the user by ear (HSBC reel Gate 2).",
+   "date": "2026-10-20"
+  },
+  "Nvidia": {
+   "spoken": "Nvidia",
+   "status": "as-is",
+   "note": "Checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "Microsoft": {
+   "spoken": "Microsoft",
+   "status": "as-is",
+   "note": "Checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "Meta": {
+   "spoken": "Meta",
+   "status": "as-is",
+   "note": "Checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "backlog": {
+   "spoken": "backlog",
+   "status": "as-is",
+   "note": "Checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "proxy": {
+   "spoken": "proxy",
+   "status": "as-is",
+   "note": "Checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "trading": {
+   "spoken": "trading",
+   "status": "as-is",
+   "note": "'trading room'; checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "room": {
+   "spoken": "room",
+   "status": "as-is",
+   "note": "'trading room'; checked in the proof clip (HSBC, 2026-10-20). Heard by the user in a delivered cut with no remark (HSBC v3, published 2026-10-20).",
+   "date": "2026-10-20"
+  },
+  "Wall": {
+   "spoken": "Wall",
+   "status": "as-is",
+   "note": "'Wall Street Easy': spoken by the voice in Black Saturday act 5 (written in braces, so never linted); the user heard it with no remark.",
+   "date": "2026-10-20"
+  },
+  "Street": {
+   "spoken": "Street",
+   "status": "as-is",
+   "note": "'Wall Street Easy': spoken by the voice in Black Saturday act 5 (written in braces, so never linted); the user heard it with no remark.",
+   "date": "2026-10-20"
+  },
+  "Easy": {
+   "spoken": "Easy",
+   "status": "as-is",
+   "note": "'Wall Street Easy': spoken by the voice in Black Saturday act 5 (written in braces, so never linted); the user heard it with no remark.",
+   "date": "2026-10-20"
+  },
+  "Brent": {
+   "spoken": "Brent",
+   "status": "approved",
+   "note": "Brent crude; approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "Washington": {
+   "spoken": "Washington",
+   "status": "approved",
+   "note": "\"Washington\" (the city and \"el Washington Post\"); approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "Post": {
+   "spoken": "Post",
+   "status": "approved",
+   "note": "\"el Washington Post\"; approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "New": {
+   "spoken": "New",
+   "status": "approved",
+   "note": "\"el New York Times\"; approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "York": {
+   "spoken": "York",
+   "status": "approved",
+   "note": "\"el New York Times\"; approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "Times": {
+   "spoken": "Times",
+   "status": "approved",
+   "note": "\"el New York Times\"; not flagged by the lint, added by hand; approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "Fed": {
+   "spoken": "Fed",
+   "status": "approved",
+   "note": "\"la Fed\", said as one word (fed); not flagged by the lint, added by hand; approved by the user from the proof clip (Brent reel, 2026-10-22). The voice's own reading.",
+   "date": "2026-10-22"
+  },
+  "Ormuz": {
+   "spoken": "Ormuz",
+   "status": "as-is",
+   "note": "Spanish name, read as written; the listen-back matched (Brent reel, 2026-10-22). Flagged by the new mid-sentence-name check. Heard by the user in a delivered cut with no remark (Brent v2, approved 2026-10-22).",
+   "date": "2026-10-22"
+  },
+  "Estados": {
+   "spoken": "Estados",
+   "status": "as-is",
+   "note": "Spanish name, read as written; the listen-back matched (Brent reel, 2026-10-22). Flagged by the new mid-sentence-name check. Heard by the user in a delivered cut with no remark (Brent v2, approved 2026-10-22).",
+   "date": "2026-10-22"
+  },
+  "Unidos": {
+   "spoken": "Unidos",
+   "status": "as-is",
+   "note": "Spanish name, read as written; the listen-back matched (Brent reel, 2026-10-22). Flagged by the new mid-sentence-name check. Heard by the user in a delivered cut with no remark (Brent v2, approved 2026-10-22).",
+   "date": "2026-10-22"
+  },
+  "Casa": {
+   "spoken": "Casa",
+   "status": "as-is",
+   "note": "Spanish name, read as written; the listen-back matched (Brent reel, 2026-10-22). Flagged by the new mid-sentence-name check. Heard by the user in a delivered cut with no remark (Brent v2, approved 2026-10-22).",
+   "date": "2026-10-22"
+  },
+  "Blanca": {
+   "spoken": "Blanca",
+   "status": "as-is",
+   "note": "Spanish name, read as written; the listen-back matched (Brent reel, 2026-10-22). Flagged by the new mid-sentence-name check. Heard by the user in a delivered cut with no remark (Brent v2, approved 2026-10-22).",
+   "date": "2026-10-22"
+  },
+  "Reserva": {
+   "spoken": "Reserva",
+   "status": "as-is",
+   "note": "Spanish name, read as written; the listen-back matched (Brent reel, 2026-10-22). Flagged by the new mid-sentence-name check. Heard by the user in a delivered cut with no remark (Brent v2, approved 2026-10-22).",
+   "date": "2026-10-22"
+  },
+  "Reducir": {
+   "spoken": "Reducir",
+   "status": "as-is",
+   "note": "Spanish word, capitalised for emphasis or as a quoted rating; heard by the user in HSBC reel (published) with no remark.",
+   "date": "2026-10-22"
+  },
+  "MUCHOS": {
+   "spoken": "MUCHOS",
+   "status": "as-is",
+   "note": "Spanish word, capitalised for emphasis or as a quoted rating; heard by the user in Black Saturday (delivered) with no remark.",
+   "date": "2026-10-22"
+  },
+  "Trump": {
+   "spoken": "Trump",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "SoFi": {
+   "spoken": "SoFi",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Coca-Cola": {
+   "spoken": "Coca-Cola",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "PayPal": {
+   "spoken": "PayPal",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Robinhood": {
+   "spoken": "Robinhood",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Visa": {
+   "spoken": "Visa",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Google": {
+   "spoken": "Google",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "ServiceNow": {
+   "spoken": "ServiceNow",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Nueva": {
+   "spoken": "Nueva",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Intel": {
+   "spoken": "Intel",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Eli": {
+   "spoken": "Eli",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Lilly": {
+   "spoken": "Lilly",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "SanDisk": {
+   "spoken": "SanDisk",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Coinbase": {
+   "spoken": "Coinbase",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Starbucks": {
+   "spoken": "Starbucks",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Exxon": {
+   "spoken": "Exxon",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Chevron": {
+   "spoken": "Chevron",
+   "status": "proposed",
+   "note": "Semana reel (El Faraon's first video): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-24"
+  },
+  "Kalshi": {
+   "spoken": "Kalshi",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'Kalshi' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "Hawkish": {
+   "spoken": "Hawkish",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'hawkish / dovish' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "hawkish": {
+   "spoken": "hawkish",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'hawkish / dovish' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "dovish": {
+   "spoken": "dovish",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'hawkish / dovish' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "Warsh": {
+   "spoken": "Warsh",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'Warsh' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "SK": {
+   "spoken": "SK",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'SK hynix' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "hynix": {
+   "spoken": "hynix",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'SK hynix' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "PCE": {
+   "spoken": "PCE",
+   "status": "approved",
+   "note": "The voice's own reading (El Faraon), option 1 of three readings of 'PCE' made in the real sentence; picked by the user by ear (semana reel Gate 2).",
+   "date": "2026-10-24"
+  },
+  "NO": {
+   "spoken": "no",
+   "status": "proposed",
+   "note": "Spanish 'no' in capitals for emphasis on screen and in the subtitles (semana act 2); the voice reads the lowercase word so it is never spelled as letters.",
+   "date": "2026-10-24"
+  },
+  "ETF": {
+   "spoken": "e-te-efe",
+   "status": "proposed",
+   "note": "Lula reel (unattended run): Spanish letters, like IA, the common reading in Latin American finance. The English i-ti-ef is the alternative; in the proof clip for the user.",
+   "date": "2026-10-26"
+  },
+  "premium": {
+   "spoken": "prémium",
+   "status": "proposed",
+   "note": "Lula reel: the Spanish reading (RAE: prémium), not the English pri-mium. In the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Brasil": {
+   "spoken": "Brasil",
+   "status": "as-is",
+   "note": "Spanish name; Lula reel. In the proof clip for El Faraon.",
+   "date": "2026-10-26"
+  },
+  "Lula": {
+   "spoken": "Lula",
+   "status": "as-is",
+   "note": "Spanish name; Lula reel. In the proof clip for El Faraon.",
+   "date": "2026-10-26"
+  },
+  "Bolsonaro": {
+   "spoken": "Bolsonaro",
+   "status": "as-is",
+   "note": "Spanish name; Lula reel. In the proof clip for El Faraon.",
+   "date": "2026-10-26"
+  },
+  "Banco": {
+   "spoken": "Banco",
+   "status": "as-is",
+   "note": "Spanish name; Lula reel. In the proof clip for El Faraon.",
+   "date": "2026-10-26"
+  },
+  "Central": {
+   "spoken": "Central",
+   "status": "as-is",
+   "note": "Spanish name; Lula reel. In the proof clip for El Faraon.",
+   "date": "2026-10-26"
+  },
+  "São": {
+   "spoken": "Sao",
+   "status": "proposed",
+   "note": "Lula reel: São Paulo said the Spanish way, sao paulo (the voice could nasalise or spell out the ã). In the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Paulo": {
+   "spoken": "Paulo",
+   "status": "as-is",
+   "note": "Lula reel",
+   "date": "2026-10-26"
+  },
+  "Suzano": {
+   "spoken": "Suzano",
+   "status": "proposed",
+   "note": "Brazilian company; the voice's own (Spanish) reading. Lula part 2 (unattended run): in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Embraer": {
+   "spoken": "Embraer",
+   "status": "proposed",
+   "note": "Brazilian company; the voice's own reading (em-bra-ér). Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Petrobras": {
+   "spoken": "Petrobras",
+   "status": "proposed",
+   "note": "Brazilian company; the voice's own reading. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Unibanco": {
+   "spoken": "Unibanco",
+   "status": "proposed",
+   "note": "Itaú Unibanco; the voice's own reading. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Bradesco": {
+   "spoken": "Bradesco",
+   "status": "proposed",
+   "note": "Brazilian bank; the voice's own reading. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Mercado": {
+   "spoken": "Mercado",
+   "status": "proposed",
+   "note": "Mercado Libre / Mercado Pago, Spanish words. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Libre": {
+   "spoken": "Libre",
+   "status": "proposed",
+   "note": "Mercado Libre, Spanish word. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Pago": {
+   "spoken": "Pago",
+   "status": "proposed",
+   "note": "Mercado Pago, Spanish word. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Nubank": {
+   "spoken": "Nubank",
+   "status": "proposed",
+   "note": "The voice's own reading (nu-bank). Lula part 2: in the proof clip; respell 'nu banc' if it spells or anglicises oddly.",
+   "date": "2026-10-26"
+  },
+  "XP": {
+   "spoken": "equis pe",
+   "status": "proposed",
+   "note": "XP Inc.: Spanish letters (equis pe), the Latin American reading; the Portuguese is 'xis pê'. Lula part 2 (unattended): in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "B3": {
+   "spoken": "be tres",
+   "status": "proposed",
+   "note": "B3, the São Paulo exchange operator: 'be tres', the Spanish reading. Lula part 2 (unattended): in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "ticker": {
+   "spoken": "ticker",
+   "status": "proposed",
+   "note": "The English word as finance Spanish uses it (tíker); the voice's own reading. Lula part 2: in the proof clip.",
+   "date": "2026-10-26"
+  },
+  "Anthropic": {
+   "spoken": "Anthropic",
+   "status": "proposed",
+   "note": "Anthropic reel (2026-10-27): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-27"
+  },
+  "Broadcom": {
+   "spoken": "Broadcom",
+   "status": "proposed",
+   "note": "Anthropic reel (2026-10-27): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-27"
+  },
+  "Amazon": {
+   "spoken": "Amazon",
+   "status": "proposed",
+   "note": "Anthropic reel (2026-10-27): the voice's own reading, to be checked in the proof clip.",
+   "date": "2026-10-27"
+  },
+  "Federal": {
+   "spoken": "Federal",
+   "status": "as-is",
+   "note": "'la Reserva Federal', a Spanish word read as written; flagged by the mid-sentence-name check (fed28 reel).",
+   "date": "2026-10-28"
+  },
+  "Kevin": {
+   "spoken": "Kevin",
+   "status": "proposed",
+   "note": "'Kevin Warsh'; the voice's own reading, decided unattended (fed28 reel), to be checked in the proof clip.",
+   "date": "2026-10-28"
+  },
+  "bearish": {
+   "spoken": "bearish",
+   "status": "proposed",
+   "note": "'Récord bearish intacto'; the voice's own reading, as hawkish/dovish were (the user picked the voice's own reading for those on the semana reel). Decided unattended on the fed28 reel; in the proof clip.",
+   "date": "2026-10-28"
+  },
+  "S&P": {
+   "spoken": "es en pi",
+   "status": "approved",
+   "note": "'el S&P 500' is said 'es en pi (quinientos)' in Spanish phonetics. The user, on the fed28 reel's first cut, after hearing 'ese an pi' and 'es en pai': \"It should be: (Spanish phonetics) es en pi in both.\" With a number, write {S&P 500|es en pi quinientos}.",
+   "date": "2026-10-28"
+  },
+  "Oracle": {
+   "spoken": "Oracle",
+   "status": "proposed",
+   "note": "The voice's own reading, picked unattended on the Oracle reel (2026-10-28; brand names have taken the voice's reading: OpenAI, Anthropic, Broadcom). Not flagged by `pron lint` (sentence-initial, no English onset); in the proof clip for the user's ear.",
+   "date": "2026-10-28"
+  },
+  "Navidad": {
+   "spoken": "Navidad",
+   "status": "as-is",
+   "note": "A Spanish word; flagged only for its capital mid-sentence (gigantes reel).",
+   "date": "2026-10-30"
+  },
+  "Tesoro": {
+   "spoken": "Tesoro",
+   "status": "as-is",
+   "note": "A Spanish word (\"bonos del Tesoro\"); flagged only for its capital (gigantes reel).",
+   "date": "2026-10-30"
+  },
+  "hackeo": {
+   "spoken": "hackeo",
+   "status": "proposed",
+   "note": "Spanish loanword; the voice reads it as written (gigantes reel, unattended; in the proof clip).",
+   "date": "2026-10-30"
+  },
+  "laptop": {
+   "spoken": "laptop",
+   "status": "proposed",
+   "note": "Read as written, as Latin American speakers say it (gigantes reel, unattended; in the proof clip).",
+   "date": "2026-10-30"
+  },
+  "Bitcoin": {
+   "spoken": "Bitcoin",
+   "status": "proposed",
+   "note": "Read as written (gigantes reel, unattended; in the proof clip).",
+   "date": "2026-10-30"
+  },
+  "Binance": {
+   "spoken": "Binance",
+   "status": "proposed",
+   "note": "Read as written (gigantes reel, unattended; in the proof clip).",
+   "date": "2026-10-30"
+  },
+  "Nasdaq": {
+   "spoken": "násdac",
+   "status": "proposed",
+   "note": "Respelled in braces, \"{Nasdaq 100|Násdac cien}\", as Spanish speakers say the index (gigantes reel, unattended; in the proof clip).",
+   "date": "2026-10-30"
+  },
+  "SMH": {
+   "spoken": "ese eme hache",
+   "status": "proposed",
+   "note": "The VanEck semiconductor ETF ticker said as Spanish letters, \"{$SMH|ese eme hache}\" (gigantes reel, unattended; in the proof clip).",
+   "date": "2026-10-30"
+  },
+  "Apple": {
+   "spoken": "Apple",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "John": {
+   "spoken": "John",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Ternus": {
+   "spoken": "Ternus",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "iPhone": {
+   "spoken": "iPhone",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Palantir": {
+   "spoken": "Palantir",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Congreso": {
+   "spoken": "Congreso",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "test": {
+   "spoken": "test",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Uber": {
+   "spoken": "Uber",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "McDonald’s": {
+   "spoken": "McDonald’s",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Qualcomm": {
+   "spoken": "Qualcomm",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Airbnb": {
+   "spoken": "Airbnb",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "DraftKings": {
+   "spoken": "DraftKings",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "Lyft": {
+   "spoken": "Lyft",
+   "status": "proposed",
+   "note": "semana2 (unattended run, 31 Oct 2026): voice expected to say it right; in the pron proof clip for the user's ear",
+   "date": "2026-10-31"
+  },
+  "AMD": {
+   "spoken": "a eme de",
+   "status": "proposed",
+   "note": "Spanish letters, as Latin American finance creators say it (the optimizer's proposal too); semana2, unattended; in the proof clip, compare with the English reading if the user objects",
+   "date": "2026-10-31"
+  },
+  "Eisenhower": {
+   "spoken": "Eisenhower",
+   "status": "proposed",
+   "note": "midterms reel (unattended): the voice's own reading, expected 'Áisenjáuer'; in the proof clip for the user's ear. If it comes out English or garbled, respell 'Áisenjáuer'.",
+   "date": "2026-11-01"
+  },
+  "Bush": {
+   "spoken": "Bush",
+   "status": "proposed",
+   "note": "midterms reel (unattended): the voice's own reading ('bush'); in the proof clip. If it reads 'bus', respell 'Bush' as 'Bush' in braces with 'Buch'.",
+   "date": "2026-11-01"
+  },
+  "Representantes": {
+   "spoken": "Representantes",
+   "status": "proposed",
+   "note": "'Cámara de Representantes': Spanish, read as written (midterms reel).",
+   "date": "2026-11-01"
+  },
+  "Senado": {
+   "spoken": "Senado",
+   "status": "proposed",
+   "note": "'el Senado': Spanish, read as written (midterms reel).",
+   "date": "2026-11-01"
+  },
+  "COVID": {
+   "spoken": "cóvid",
+   "status": "proposed",
+   "note": "fondos reel (2026-11-02): 'más que en el COVID'. Respelled as the common Latin American reading, a llana word (kóbid), so the voice neither spells the acronym (ce-o-uve-i-de) nor reads it the English way; screen and subtitles keep 'COVID'. In the pron proof clip for the user's ear.",
+   "date": "2026-11-02"
+  },
+  "Goldman": {
+   "spoken": "Goldman",
+   "status": "proposed",
+   "note": "fondos reel (2026-11-02): the voice's own reading ('Goldman Sachs'), as brand and bank names have taken it (the user picked the voice's own reading ('Goldman Sachs') for HSBC, OpenAI, Kalshi, Warsh, SK hynix); in the pron proof clip for the user's ear.",
+   "date": "2026-11-02"
+  },
+  "Sachs": {
+   "spoken": "Sachs",
+   "status": "proposed",
+   "note": "fondos reel (2026-11-02): the voice's own reading ('Goldman Sachs'), as brand and bank names have taken it (the user picked the voice's own reading ('Goldman Sachs') for HSBC, OpenAI, Kalshi, Warsh, SK hynix); in the pron proof clip for the user's ear.",
+   "date": "2026-11-02"
+  },
+  "Morgan": {
+   "spoken": "Morgan",
+   "status": "proposed",
+   "note": "fondos reel (2026-11-02): the voice's own reading ('Morgan Stanley'), as brand and bank names have taken it (the user picked the voice's own reading ('Morgan Stanley') for HSBC, OpenAI, Kalshi, Warsh, SK hynix); in the pron proof clip for the user's ear.",
+   "date": "2026-11-02"
+  },
+  "Stanley": {
+   "spoken": "Stanley",
+   "status": "proposed",
+   "note": "fondos reel (2026-11-02): the voice's own reading ('Morgan Stanley'), as brand and bank names have taken it (the user picked the voice's own reading ('Morgan Stanley') for HSBC, OpenAI, Kalshi, Warsh, SK hynix); in the pron proof clip for the user's ear.",
+   "date": "2026-11-02"
+  },
+  "Qatar": {
+   "spoken": "Catar",
+   "status": "proposed",
+   "note": "patron reel (2026-11-03, unattended): the RAE's Spanish form \"Catar\" (/ka'tar/), so El Faraon can't read an English \"kuatar\" or \"guatar\"; the screen keeps \"Qatar\". Claude's pick alone: in the proof clip and on the review page for the user's ear (NAR-12).",
+   "date": "2026-11-03"
+  }
+ }
+}

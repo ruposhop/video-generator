@@ -1,0 +1,21 @@
+{
+  "job": "act1",
+  "music": {
+    "prompt": "Light, modern electronic underscore for a short explainer narrated in Spanish. Around 100 BPM. Soft sub-bass pulse, muted plucks, airy pads. Steady, positive, unobtrusive, ends on a held chord. No vocals, no lead melody, no big drums: it must sit under a voice. Instrumental only.",
+    "seconds": 28
+  },
+  "sfx": {
+    "ping": {
+      "prompt": "Single soft modern UI select ping, glassy, short, subtle",
+      "seconds": 0.6
+    },
+    "card": {
+      "prompt": "Soft solid thock of a card placed on a table, short, clean",
+      "seconds": 0.6
+    },
+    "whoosh": {
+      "prompt": "Smooth airy whoosh, quick transition, clean, no impact",
+      "seconds": 1.0
+    }
+  }
+}

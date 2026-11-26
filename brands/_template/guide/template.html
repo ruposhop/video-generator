@@ -1,0 +1,410 @@
+<title>Wall Street Easy Video Brand</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,800;0,900;1,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: a broadcast rundown. Mono spec labels on the left, the material on the right; one dark world, like the reels themselves. */
+:root {
+  --night: #050A18;
+  --navy: #0A1430;
+  --raised: #111D3F;
+  --blue: #1E56E7;
+  --blue-bright: #5B8CFF;
+  --white: #FFFFFF;
+  --mist: #A9B4CC;
+  --dim: #6F7C99;
+  --line: rgba(169, 180, 204, 0.16);
+  --down: #FF4D5E;
+  --up: #2BD67B;
+  --caution: #F5B83D;
+  --paper: #F4F6FB;
+  --ink: #0F172A;
+  --display: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--night);
+  color: var(--white);
+  font-family: var(--display);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.label {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; max-width: 62ch; color: var(--mist); }
+p strong { color: var(--white); font-weight: 500; }
+code { font-family: var(--mono); font-size: 0.86em; color: var(--white); background: var(--raised); padding: 1px 6px; border-radius: 4px; }
+
+/* Header */
+.top {
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(70% 140% at 75% 0%, rgba(30, 86, 231, 0.28), rgba(30, 86, 231, 0) 60%),
+    var(--night);
+}
+.top .wrap { padding-block: 28px 56px; display: grid; gap: 40px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.topbar svg { height: 26px; width: auto; display: block; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: center; }
+.hero h1 { font-size: clamp(44px, 7vw, 92px); line-height: 0.95; letter-spacing: -0.04em; font-weight: 300; }
+.hero h1 b { font-weight: 900; display: block; }
+.hero h1 .box { background: var(--blue); padding: 0 0.12em; border-radius: 0.08em; margin-left: -0.04em; }
+.hero .lede { margin-top: 24px; font-size: 19px; }
+.hero .meta { margin-top: 28px; display: flex; gap: 24px; flex-wrap: wrap; }
+.phone {
+  width: 300px;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 40px 100px rgba(5, 10, 24, 0.8), 0 0 0 8px rgba(17, 29, 63, 0.6);
+  background: var(--navy);
+}
+.phone video, .phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Sections */
+section { border-bottom: 1px solid var(--line); }
+section > .wrap { padding-block: 64px; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; }
+.side { display: grid; gap: 10px; align-content: start; }
+.side h2 { font-size: 30px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; }
+.body { display: grid; gap: 32px; min-width: 0; }
+
+/* Logo */
+.logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.tile { border-radius: 14px; padding: 28px; min-height: 170px; display: grid; place-items: center; position: relative; border: 1px solid var(--line); }
+.tile svg { width: 100%; height: auto; max-height: 64px; }
+.tile.icon svg { max-height: 96px; width: auto; }
+.tile .label { position: absolute; left: 14px; bottom: 12px; }
+.tile.on-navy { background: var(--navy); }
+.tile.on-blue { background: var(--blue); }
+.tile.on-blue .label { color: rgba(255, 255, 255, 0.8); }
+.tile.on-paper { background: var(--paper); }
+.tile.on-paper .label { color: var(--dim); }
+.rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.rule h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+.rule p { font-size: 15px; }
+.sting { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 32px; align-items: center; }
+.sting .phone { width: 200px; border-radius: 20px; }
+
+/* Color */
+.swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.sw { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--navy); }
+.sw .chip { height: 88px; }
+.sw .info { padding: 12px 14px 14px; display: grid; gap: 2px; }
+.sw .name { font-weight: 800; font-size: 15px; }
+.sw .hex { font-family: var(--mono); font-size: 13px; color: var(--white); font-variant-numeric: tabular-nums; }
+.sw .use { font-size: 13px; color: var(--mist); line-height: 1.4; margin-top: 4px; }
+.group-label { margin-bottom: -16px; }
+
+/* Type */
+.specimen { background: var(--navy); border: 1px solid var(--line); border-radius: 16px; padding: 36px; display: grid; gap: 8px; overflow: hidden; }
+.specimen .thin { font-weight: 300; font-size: clamp(30px, 4.4vw, 54px); color: var(--mist); letter-spacing: -0.03em; line-height: 1.05; }
+.specimen .black { font-weight: 900; font-size: clamp(44px, 7.4vw, 96px); letter-spacing: -0.045em; line-height: 0.92; }
+.specimen .black .box { background: var(--blue); padding: 0 0.09em; border-radius: 0.06em; }
+.specimen .mono { font-family: var(--mono); font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mist); margin-top: 18px; }
+.scale-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+th { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
+td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--white); white-space: nowrap; }
+td { color: var(--mist); }
+td:first-child { color: var(--white); font-weight: 500; }
+
+/* Motion */
+.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
+.principle h3 { font-size: 20px; font-weight: 800; letter-spacing: -0.015em; margin-bottom: 6px; }
+.principle p { font-size: 15px; }
+.curves { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.curve { background: var(--navy); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 10px; }
+.curve svg { width: 100%; height: auto; display: block; }
+.curve .label { color: var(--white); }
+.curve .sub { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+
+/* Captions & numbers */
+.split { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 36px; align-items: start; }
+.frame-img { width: 100%; max-width: 100%; border-radius: 16px; border: 1px solid var(--line); display: block; }
+.specs { display: grid; gap: 0; }
+.spec { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.spec dt { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dim); padding-top: 3px; }
+.spec dd { margin: 0; color: var(--mist); }
+.spec dd b { color: var(--white); font-weight: 500; }
+.ex { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ex div { background: var(--navy); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: grid; gap: 6px; }
+.ex .yes { font-family: var(--display); font-weight: 900; font-size: 30px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.ex .yes.neg { color: var(--down); }
+.ex .no { font-family: var(--mono); font-size: 13px; color: var(--dim); text-decoration: line-through; }
+.ex p { font-size: 14px; }
+
+/* Frames gallery */
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.gallery figure { margin: 0; display: grid; gap: 10px; }
+.gallery img { width: 100%; max-width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); display: block; }
+.gallery figcaption { display: grid; gap: 2px; }
+.gallery figcaption b { font-weight: 800; font-size: 15px; }
+.gallery figcaption span { font-size: 14px; color: var(--mist); }
+.note { border-left: 3px solid var(--caution); padding: 4px 0 4px 16px; }
+.note p { font-size: 15px; }
+
+/* Pending */
+.pending { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.pending div { border: 1px dashed var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 6px; }
+.pending h3 { font-size: 17px; font-weight: 800; }
+.pending p { font-size: 15px; }
+footer .wrap { padding-block: 32px 48px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+:focus-visible { outline: 2px solid var(--blue-bright); outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero .phone { justify-self: start; }
+  section > .wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-block: 48px; }
+  .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .curves { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .split .frame-img { max-width: 300px; }
+}
+@media (max-width: 620px) {
+  .logos, .rules, .principles, .ex, .pending { grid-template-columns: minmax(0, 1fr); }
+  .sting { grid-template-columns: minmax(0, 1fr); }
+  .spec { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .specimen { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  video { display: none; }
+  .phone { background: var(--navy) url("assets/sampler-poster.jpg") center / cover no-repeat; }
+  .sting .phone { background-image: url("assets/sting-poster.jpg"); }
+}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="topbar">
+      {{LOGO_WHITE}}
+      <span class="label">Video brand kit · v0.3 · 18 oct 2026</span>
+    </div>
+    <div class="hero">
+      <div>
+        <span class="label">Instagram Reels · 9:16 · Español</span>
+        <h1 style="margin-top:18px">Wall Street, <b>en <span class="box">claro.</span></b></h1>
+        <p class="lede">How Wall Street Easy looks, moves and reads on video. Every scene does one job: it takes the noise of the market and resolves it into <strong>one clear signal</strong> the viewer can repeat.</p>
+        <div class="meta">
+          <span class="label">Source of truth: <code>brand/brand.json</code></span>
+          <span class="label">Renderer: Remotion</span>
+        </div>
+      </div>
+      <div class="phone" aria-label="Brand motion sampler">
+        <video src="assets/wse-brand-sampler.mp4" poster="assets/sampler-poster.jpg" autoplay muted loop playsinline></video>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="logo">
+  <div class="wrap">
+    <div class="side"><span class="label">Logo</span><h2>The mark stays as it is</h2></div>
+    <div class="body">
+      <p>The existing bull-hand mark and the <strong>WALLSTREET</strong> thin / <strong>EASY</strong> bold wordmark are kept exactly as they appear on the site, rebuilt as clean vectors. That thin-to-bold contrast is where the whole type system below comes from.</p>
+      <div class="logos">
+        <div class="tile on-navy">{{LOGO_WHITE}}<span class="label">White · default on video</span></div>
+        <div class="tile on-blue">{{LOGO_WHITE}}<span class="label">White on brand blue</span></div>
+        <div class="tile on-paper">{{LOGO_BLUE}}<span class="label">Blue on paper</span></div>
+      </div>
+      <div class="logos">
+        <div class="tile icon on-navy">{{ICON_WHITE}}<span class="label">Icon · avatar, watermark</span></div>
+        <div class="tile icon on-paper">{{ICON_BLUE}}<span class="label">Icon · light surfaces</span></div>
+        <div class="tile icon on-blue">{{ICON_WHITE}}<span class="label">Icon on blue</span></div>
+      </div>
+      <div class="rules">
+        <div class="rule"><h3>Clear space</h3><p>Keep a margin equal to the height of the fist on every side. Nothing enters it, captions included.</p></div>
+        <div class="rule"><h3>Minimum size</h3><p>260 px wide on a 1080 px frame. Below that, use the icon alone.</p></div>
+        <div class="rule"><h3>Don't</h3><p>Recolor it outside white, blue and ink; stretch it; put it in a box; add effects; or open a reel with it. The logo closes, it never opens.</p></div>
+      </div>
+      <div class="sting">
+        <div class="phone" aria-label="Logo sting">
+          <video src="assets/wse-brand-sting.mp4" poster="assets/sting-poster.jpg" autoplay muted loop playsinline></video>
+        </div>
+        <div style="display:grid;gap:10px">
+          <span class="label">Logo sting · 3 s · end card intro</span>
+          <p>The signal line draws across the frame, climbs like a chart and hands off to the mark. <strong>WALLSTREET</strong> types in thin, <strong>EASY</strong> lands heavy, then the tagline. A two-second sound logo will be scored to these exact beats.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="color">
+  <div class="wrap">
+    <div class="side"><span class="label">Color</span><h2>Blue is the only brand color</h2></div>
+    <div class="body">
+      <p>Night-navy ground, white type, brand blue for emphasis. Red and green are reserved for prices going down and up; they never decorate.</p>
+      <span class="label group-label">Brand</span>
+      <div class="swatches">
+        <div class="sw"><div class="chip" style="background:var(--night)"></div><div class="info"><span class="name">Night</span><span class="hex">#050A18</span><span class="use">Frame edges, vignette</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--navy)"></div><div class="info"><span class="name">Navy</span><span class="hex">#0A1430</span><span class="use">Default background</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--blue)"></div><div class="info"><span class="name">Blue</span><span class="hex">#1E56E7</span><span class="use">Highlight boxes, logo, key word</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--blue-bright)"></div><div class="info"><span class="name">Signal blue</span><span class="hex">#5B8CFF</span><span class="use">Lines, numbers and text on dark</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--white)"></div><div class="info"><span class="name">White</span><span class="hex">#FFFFFF</span><span class="use">Primary type</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--mist)"></div><div class="info"><span class="name">Mist</span><span class="hex">#A9B4CC</span><span class="use">Thin context lines, labels</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--raised)"></div><div class="info"><span class="name">Navy raised</span><span class="hex">#111D3F</span><span class="use">Glow center, panels</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--paper)"></div><div class="info"><span class="name">Paper</span><span class="hex">#F4F6FB</span><span class="use">Rare light scenes, thumbnails</span></div></div>
+      </div>
+      <span class="label group-label">Market semantics</span>
+      <div class="swatches">
+        <div class="sw"><div class="chip" style="background:var(--down)"></div><div class="info"><span class="name">Down</span><span class="hex">#FF4D5E</span><span class="use">Falling prices, thresholds crossed</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--up)"></div><div class="info"><span class="name">Up</span><span class="hex">#2BD67B</span><span class="use">Rising prices only</span></div></div>
+        <div class="sw"><div class="chip" style="background:var(--caution)"></div><div class="info"><span class="name">Caution</span><span class="hex">#F5B83D</span><span class="use">Warnings, "ojo" moments</span></div></div>
+        <div class="sw"><div class="chip" style="background:#B3202F"></div><div class="info"><span class="name">Down deep</span><span class="hex">#B3202F</span><span class="use">Caption box behind negatives</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="type">
+  <div class="wrap">
+    <div class="side"><span class="label">Typography</span><h2>Thin sets it up, bold lands it</h2></div>
+    <div class="body">
+      <p><strong>Hanken Grotesk</strong> (the site's own face) carries everything people read. <strong>IBM Plex Mono</strong> handles labels, tickers and data. Both are free Google Fonts.</p>
+      <div class="specimen">
+        <span class="thin">Ese número es</span>
+        <span class="black">LA CLAVE</span>
+        <span class="black"><span class="box">DE TODO.</span></span>
+        <span class="mono">01 · El número — label, IBM Plex Mono 500</span>
+      </div>
+      <div class="scale-wrap">
+        <table>
+          <thead><tr><th>Role</th><th>Size on 1080 px</th><th>Weight</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>Hero number</td><td class="num">480 px</td><td class="num">900</td><td>The one figure the scene is about</td></tr>
+            <tr><td>Display</td><td class="num">132–172 px</td><td class="num">900</td><td>The point of the scene, all caps</td></tr>
+            <tr><td>Display thin</td><td class="num">84–120 px</td><td class="num">300</td><td>Context line that sets up the display</td></tr>
+            <tr><td>Caption</td><td class="num">68 px</td><td class="num">800</td><td>Word-by-word subtitles</td></tr>
+            <tr><td>Body</td><td class="num">44–56 px</td><td class="num">500</td><td>Rows and card fields 44 px; sublines and quotes 56 px</td></tr>
+            <tr><td>Data</td><td class="num">44–56 px</td><td class="num">Mono 600</td><td>Percentages, prices, tickers</td></tr>
+            <tr><td>Label</td><td class="num">36–40 px</td><td class="num">Mono 500</td><td>Labels, datelines and data labels 40 px; source lines and footnotes 36 px. Nothing meant to be read on a phone goes below 36 px</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="motion">
+  <div class="wrap">
+    <div class="side"><span class="label">Motion</span><h2>From noise to signal</h2></div>
+    <div class="body">
+      <div class="principles">
+        <div class="principle"><h3>One idea per scene</h3><p>Each scene starts busy and ends on one clear number or phrase. If a viewer can't repeat it, the scene isn't done.</p></div>
+        <div class="principle"><h3>The line leads</h3><p>A single signal-blue line draws charts, underlines words, becomes thresholds and carries us between scenes.</p></div>
+        <div class="principle"><h3>Numbers are the heroes</h3><p>Figures count up with weight, land with a small settle and sit huge. Always exact, always rendered in code.</p></div>
+        <div class="principle"><h3>Every move has a cause</h3><p>No wipes or PowerPoint transitions. The next scene grows out of an object in the last one.</p></div>
+        <div class="principle"><h3>Silence before the point</h3><p>A short hold, about 9 frames, before the key reveal. The cut and the sound hit land together.</p></div>
+        <div class="principle"><h3>Red means down</h3><p>Color changes only when the market does. A line turns red when it crosses the threshold, not before.</p></div>
+      </div>
+      <div class="curves">{{CURVES}}</div>
+      <div class="scale-wrap">
+        <table>
+          <thead><tr><th>Timing at 30 fps</th><th>Frames</th><th>Seconds</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>Micro</td><td class="num">6</td><td class="num">0,20</td><td>Caption word pops, small state changes</td></tr>
+            <tr><td>Standard</td><td class="num">12</td><td class="num">0,40</td><td>Labels, rows, most entrances</td></tr>
+            <tr><td>Emphasis</td><td class="num">18</td><td class="num">0,60</td><td>Headlines, highlight boxes</td></tr>
+            <tr><td>Scene</td><td class="num">24</td><td class="num">0,80</td><td>Line draws, camera moves, handoffs</td></tr>
+            <tr><td>Stagger</td><td class="num">2–3</td><td class="num">0,07–0,10</td><td>Between letters, words or rows</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="captions">
+  <div class="wrap">
+    <div class="side"><span class="label">Captions &amp; layout</span><h2>Readable with the sound off</h2></div>
+    <div class="body">
+      <div class="split">
+        <img class="frame-img" src="assets/frame03-chart-safe.jpg" alt="Chart style frame with Instagram's interface zones shaded in red" loading="lazy">
+        <dl class="specs">
+          <div class="spec"><dt>Style</dt><dd><b>Hanken Grotesk 800, 68 px</b>, white, up to 4 words and 2 lines per chunk.</dd></div>
+          <div class="spec"><dt>Active word</dt><dd>Sits in a <b>brand-blue box</b> that pops as the word is spoken. Negative numbers get a deep red box.</dd></div>
+          <div class="spec"><dt>Numbers</dt><dd>Signal blue when positive or neutral, red when negative.</dd></div>
+          <div class="spec"><dt>Position</dt><dd>Centered at <b>y = 1310</b>, the same spot in every scene, so the eye never hunts.</dd></div>
+          <div class="spec"><dt>Redundancy</dt><dd>Hidden while big on-screen type is already saying the same words.</dd></div>
+          <div class="spec"><dt>Safe zone</dt><dd>Nothing important in the <b>top 230 px</b>, <b>bottom 440 px</b> or <b>right 150 px</b> on a 1080 × 1920 frame: Instagram's interface covers them (shaded red at left).</dd></div>
+          <div class="spec"><dt>Exports</dt><dd>Burned into the video, plus an <code>.srt</code> file for accessibility.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="numbers">
+  <div class="wrap">
+    <div class="side"><span class="label">Numbers</span><h2>Written the Spanish way</h2></div>
+    <div class="body">
+      <div class="ex">
+        <div><span class="yes">9,6%</span><span class="no">9.6%</span><p>Decimal comma.</p></div>
+        <div><span class="yes">36.600 millones</span><span class="no">36,600M · 36.6B · 36.600 MM</span><p>Thousands point, and "millones" written out on screen.</p></div>
+        <div><span class="yes">8,5 billones</span><span class="no">8,5 trillones</span><p>Spanish long scale: 1 billón = 10¹², the English "trillion".</p></div>
+        <div><span class="yes neg">−15%</span><span class="no">-15% in white</span><p>A real minus sign, in red.</p></div>
+      </div>
+      <div class="note"><p><strong>Figures are never drawn by an AI image or video model.</strong> Every number, chart and ticker is rendered in code from a fact-checked list, so it is exact on every frame.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="frames">
+  <div class="wrap">
+    <div class="side"><span class="label">Style frames</span><h2>How the reel will look</h2></div>
+    <div class="body">
+      <div class="note"><p>These use example lines and fictional figures to show the look; a real video uses only fact-checked figures. <strong>Charts draw a plain curve between the two real data points</strong> (no invented price path), and the threshold line's position is illustrative.</p></div>
+      <div class="gallery">
+        <figure><img src="assets/frame01-hook.jpg" alt="Hook frame: a huge example 15% over a rising signal line" loading="lazy"><figcaption><b>Hook</b><span>Frame one is already the number. It counts up from 9,6 while the line climbs.</span></figcaption></figure>
+        <figure><img src="assets/frame02-statement.jpg" alt="Statement frame: Ese número es / LA CLAVE / DE TODO in a blue box" loading="lazy"><figcaption><b>Statement</b><span>Thin setup, bold payoff, blue box on the word that matters.</span></figcaption></figure>
+        <figure><img src="assets/frame03-chart.jpg" alt="Chart frame: the yield line turns red as it crosses a dashed threshold" loading="lazy"><figcaption><b>Chart</b><span>The line turns red the moment it crosses the distress threshold.</span></figcaption></figure>
+        <figure><img src="assets/frame04-board.jpg" alt="Board frame: seven example companies with red bars and percentage drops" loading="lazy"><figcaption><b>Board</b><span>Dense data lives on screen; the narration only names the headline.</span></figcaption></figure>
+        <figure><img src="assets/frame05-quote.jpg" alt="Quote frame: an example quote, irracional, against NO LE CREE" loading="lazy"><figcaption><b>Quote</b><span>A claim, a rule, the market's answer.</span></figcaption></figure>
+        <figure><img src="assets/frame06-endcard.jpg" alt="End card: logo, call to action, website and disclaimer" loading="lazy"><figcaption><b>End card</b><span>Logo sting, call to action, site and the legal notice (shown, never narrated) inside the safe zone.</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pending">
+  <div class="wrap">
+    <div class="side"><span class="label">Still to define</span><h2>Sound</h2></div>
+    <div class="body">
+      <div class="pending">
+        <div><h3>Narrator</h3><p>A stock ElevenLabs Spanish voice, picked by auditioning a few candidates on the same paragraph.</p></div>
+        <div><h3>Music bed</h3><p>A quiet pulse that follows the acts, sitting about 18–20 dB under the voice, with silence before the big reveals.</p></div>
+        <div><h3>Sound design</h3><p>Hits timed to the numbers, the line crossing and the logo sting.</p></div>
+        <div><h3>Sound logo</h3><p>Two seconds, scored to the sting's beats.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="label">Your brand · yourbrand.com</span>
+    <span class="label">Esto no es consejo de inversión.</span>
+  </div>
+</footer>

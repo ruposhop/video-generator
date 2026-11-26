@@ -1,0 +1,8 @@
+# Python tools in pipeline/ (install into .venv: .venv/Scripts/python -m pip install -r requirements.txt)
+requests==2.34.2
+numpy==2.5.4
+scipy==1.18.1
+faster-whisper==1.2.1
+# pulled in by faster-whisper; pinned because av's API drift broke audio decoding once (playbook ENG-8)
+av==19.0.1
+ctranslate2==4.8.3

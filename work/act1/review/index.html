@@ -1,0 +1,222 @@
+<title>Demo act · review page template</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Template: copy this page per video and fill each section. Layout: an editor's review sheet. The cut first, then each decision the cut depends on, then the bill. Same dark world as the reel. */
+:root {
+  --night: #050A18;
+  --navy: #0A1430;
+  --raised: #111D3F;
+  --blue: #1E56E7;
+  --blue-bright: #5B8CFF;
+  --white: #FFFFFF;
+  --mist: #A9B4CC;
+  --dim: #6F7C99;
+  --line: rgba(169, 180, 204, 0.16);
+  --down: #FF4D5E;
+  --up: #2BD67B;
+  --caution: #F5B83D;
+  --display: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--night); color: var(--white); font-family: var(--display); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.label { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mist); }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 64ch; color: var(--mist); }
+p strong, li strong { color: var(--white); font-weight: 500; }
+code { font-family: var(--mono); font-size: 0.85em; color: var(--white); background: var(--raised); padding: 1px 6px; border-radius: 4px; }
+
+header { border-bottom: 1px solid var(--line); background: radial-gradient(70% 120% at 80% 0%, rgba(30, 86, 231, 0.26), rgba(30, 86, 231, 0) 60%), var(--night); }
+header .wrap { padding-block: 32px 56px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: center; }
+h1 { font-size: clamp(40px, 6vw, 76px); line-height: 0.95; letter-spacing: -0.04em; font-weight: 300; margin-top: 16px; }
+h1 b { font-weight: 900; display: block; }
+.lede { margin-top: 20px; font-size: 18px; }
+.stats { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.stat { background: var(--navy); padding: 14px 16px; display: grid; gap: 2px; }
+.stat b { font-size: 26px; font-weight: 900; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.phone { width: 320px; max-width: 100%; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden; border: 1px solid var(--line); background: var(--navy); box-shadow: 0 40px 100px rgba(5, 10, 24, 0.8), 0 0 0 8px rgba(17, 29, 63, 0.6); }
+.phone video { width: 100%; height: 100%; display: block; object-fit: cover; background: var(--navy); }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 250px)); gap: 20px; }
+.pair figure { margin: 0; display: grid; gap: 10px; }
+.pair .phone { width: 100%; border-radius: 22px; }
+.pair figcaption { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.pair figcaption b { font-weight: 800; }
+.pair figcaption span { font-family: var(--mono); font-size: 12px; color: var(--mist); font-variant-numeric: tabular-nums; }
+
+section { border-bottom: 1px solid var(--line); }
+section > .wrap { padding-block: 56px; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; }
+.side { display: grid; gap: 10px; align-content: start; }
+.side h2 { font-size: 28px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; }
+.body { display: grid; gap: 24px; min-width: 0; }
+
+.beats { display: grid; gap: 0; }
+.beat { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.beat .t { font-family: var(--mono); font-size: 13px; color: var(--white); font-variant-numeric: tabular-nums; padding-top: 2px; }
+.beat p { font-size: 15px; }
+
+.voices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.voice { background: var(--navy); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: grid; gap: 10px; align-content: start; }
+.voice.picked { border-color: var(--blue-bright); box-shadow: 0 0 0 1px var(--blue-bright) inset; }
+.voice h3 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.voice .meta { font-family: var(--mono); font-size: 12px; color: var(--mist); line-height: 1.6; }
+.voice audio { width: 100%; }
+.chip { justify-self: start; font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; background: var(--blue); color: var(--white); }
+
+.media { width: 100%; max-width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; background: var(--navy); }
+.takes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.take { display: grid; gap: 4px; }
+.take b { font-weight: 800; }
+.take span { font-size: 14px; color: var(--mist); }
+.take .verdict { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; }
+.ok { color: var(--up); }
+.no { color: var(--down); }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14.5px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
+td { color: var(--mist); }
+td.num, th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--white); white-space: nowrap; }
+tr.total td { color: var(--white); font-weight: 800; border-bottom: 0; }
+td b { color: var(--white); font-weight: 500; }
+.basis { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 6px; border-radius: 5px; white-space: nowrap; }
+.basis.billed { background: rgba(43, 214, 123, 0.14); color: var(--up); }
+.basis.est { background: rgba(245, 184, 61, 0.14); color: var(--caution); }
+
+.note { border-left: 3px solid var(--caution); padding: 4px 0 4px 16px; }
+.note p { font-size: 15px; }
+.fix { display: grid; gap: 12px; }
+.fix div { background: var(--navy); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: grid; gap: 6px; }
+.fix .id { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; color: var(--caution); text-transform: uppercase; }
+.fix .line { color: var(--white); font-size: 15.5px; }
+.fix p { font-size: 14.5px; }
+footer .wrap { padding-block: 28px 48px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+:focus-visible { outline: 2px solid var(--blue-bright); outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  header .wrap { grid-template-columns: minmax(0, 1fr); }
+  section > .wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-block: 44px; }
+  .voices, .takes { grid-template-columns: minmax(0, 1fr); }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style>
+
+<header>
+  <div class="wrap">
+    <div>
+      <span class="label">&lt;Brand&gt; · &lt;video&gt; · act I · draft 1</span>
+      <h1>Demo act. <b>Review page template.</b></h1>
+      <p class="lede">Copy this page for each video and replace every placeholder: the cut first, then each decision the cut depends on (voice, AI takes), then the bill and the fact check. The demo act ships synthetic timings and no audio, so the numbers below are placeholders.</p>
+      <div class="stats">
+        <div class="stat"><span class="label">Length</span><b>0:26</b></div>
+        <div class="stat"><span class="label">API cost, all-in</span><b>$0.00</b></div>
+        <div class="stat"><span class="label">In one final cut</span><b>$0.00</b></div>
+        <div class="stat"><span class="label">Render time</span><b>~1 min</b></div>
+      </div>
+    </div>
+    <div class="pair">
+      <figure>
+        <div class="phone"><video src="assets/act1-demo.mp4" poster="assets/act1-demo-poster.jpg" controls playsinline preload="metadata"></video></div>
+        <figcaption><b>Voice A</b><span>&lt;seconds&gt; · &lt;words/min&gt;</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><video src="assets/act1-voice-b.mp4" poster="assets/act1-voice-b-poster.jpg" controls playsinline preload="metadata"></video></div>
+        <figcaption><b>Voice B</b><span>&lt;seconds&gt; · &lt;words/min&gt;</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<section id="cut">
+  <div class="wrap">
+    <div class="side"><span class="label">The cut</span><h2>Beat by beat</h2></div>
+    <div class="body">
+      <p>Every visual change is tied to a spoken word, so swapping the voice or a line regenerates the timing automatically. This page plays compressed previews; the full-quality masters are in <code>renders/&lt;video&gt;/</code>.</p>
+      <div class="beats">
+        <div class="beat"><span class="t">0:00</span><p><strong>Intro.</strong> The label moves on frame one; the headline lands on "ancla" and its bold line on "palabra".</p></div>
+        <div class="beat"><span class="t">0:08</span><p><strong>Steps.</strong> The number lands on "3"; one card per step, each on its own word: "guion", "voz", "animación".</p></div>
+        <div class="beat"><span class="t">0:15</span><p><strong>Close.</strong> The question on "¿Y si cambias la voz?", the answer stamps in on "recalculan".</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <div class="side"><span class="label">Narrator</span><h2>Voice auditions</h2></div>
+    <div class="body">
+      <p>Same paragraph (<code>work/act1/auditions/expected.txt</code>), same model, one take per voice (<code>pipeline.audition</code>). Mark the one the person picks.</p>
+      <div class="voices">
+        <div class="voice picked">
+          <span class="chip">Picked</span>
+          <h3>Voice A</h3>
+          <span class="meta">&lt;style · accent&gt;<br>&lt;seconds&gt; · &lt;wpm&gt;</span>
+          <audio src="assets/voice-a.mp3" controls preload="none"></audio>
+        </div>
+        <div class="voice">
+          <h3>Voice B</h3>
+          <span class="meta">&lt;style · accent&gt;<br>&lt;seconds&gt; · &lt;wpm&gt;</span>
+          <audio src="assets/voice-b.mp3" controls preload="none"></audio>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shot">
+  <div class="wrap">
+    <div class="side"><span class="label">AI shot</span><h2>&lt;Shot name&gt;</h2></div>
+    <div class="body">
+      <p>The start frame and each take, with what it was asked to do and whether it did it (spec: <code>work/act1/shots.json</code>).</p>
+      <div class="takes">
+        <div class="take"><b>&lt;Model&gt; · take 1</b><span>&lt;what it did&gt;. &lt;seconds to generate&gt;. &lt;$&gt;.</span><span class="verdict ok">Used</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="costs">
+  <div class="wrap">
+    <div class="side"><span class="label">Costs</span><h2>Every API call</h2></div>
+    <div class="body">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Item</th><th>Provider · model</th><th class="num">Units</th><th class="num">USD</th><th>How measured</th></tr></thead>
+          <tbody>
+            <tr><td><b>Narration</b></td><td>ElevenLabs · &lt;model&gt;</td><td class="num">&lt;credits&gt;</td><td class="num">0.000</td><td><span class="basis billed">billed credits</span></td></tr>
+            <tr><td><b>Music bed</b></td><td>ElevenLabs · &lt;model&gt;</td><td class="num">&lt;credits&gt;</td><td class="num">0.000</td><td><span class="basis est">estimate</span></td></tr>
+            <tr><td><b>AI shot</b></td><td>fal · &lt;model&gt;</td><td class="num">&lt;seconds · resolution&gt;</td><td class="num">0.000</td><td><span class="basis billed">billed</span></td></tr>
+            <tr class="total"><td>Total</td><td>From <code>costs/ledger.jsonl</code></td><td class="num"></td><td class="num">0.000</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">
+        <p><strong>How exact these are.</strong> Say for each row whether it is a billed figure or an estimate (playbook/09-costs.md).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="facts">
+  <div class="wrap">
+    <div class="side"><span class="label">Fact check</span><h2>What holds, what needs a call</h2></div>
+    <div class="body">
+      <p>When the project's fact check is on, list each checked figure with its source, and each line that needs the person's call before it is recorded.</p>
+      <div class="fix">
+        <div><span class="id">&lt;claim · verdict&gt;</span><span class="line">"&lt;the line as written&gt;"</span><p>&lt;what the sources say, and a suggested rewrite&gt;</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="label">&lt;Brand&gt; · internal draft</span>
+    <span class="label">&lt;legal notice from brand.json&gt;</span>
+  </div>
+</footer>

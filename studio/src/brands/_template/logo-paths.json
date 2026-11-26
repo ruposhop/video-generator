@@ -1,0 +1,20 @@
+{
+	"_doc": "PLACEHOLDER logo. The brand-setup skill replaces it with the brand's real logo: viewBox and iconViewBox as [x, y, w, h]; parts drawn in order at (x, y); each part a list of SVG paths (d, optional transform). Keep a part named \"icon\" for the mark (LogoIcon draws it alone) and split the wordmark into parts that make sense to animate.",
+	"viewBox": [0, 0, 250, 40],
+	"iconViewBox": [0, -1, 40, 42],
+	"parts": [
+		{
+			"name": "icon",
+			"paths": [{"d": "M2 26h8v14H2z"}, {"d": "M16 16h8v24h-8z"}, {"d": "M30 4h8v36h-8z"}]
+		},
+		{
+			"name": "word",
+			"x": 54,
+			"y": 34,
+			"text": "YOUR BRAND",
+			"fontSize": 34,
+			"fontWeight": 900,
+			"letterSpacing": -1
+		}
+	]
+}

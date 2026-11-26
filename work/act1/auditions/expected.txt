@@ -1,0 +1,1 @@
+Este es un acto de demostración. Cada cambio en pantalla se ancla a una palabra hablada, nunca a un segundo fijo.

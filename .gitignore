@@ -1,0 +1,60 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Environments and dependencies
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Outputs (re-creatable from code + specs)
+renders/
+studio/out/
+*.log
+*.zip
+
+# Media: audio, video, images and raw frames are generated or downloaded, never versioned.
+# Code, specs (shots.json, audio.json, gaps.json), scripts, timelines, the ledger and the playbook are.
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.rgb
+# The presenter's portrait is his identity (PRE-2): the one image kept in git
+!brand/presenter/*.png
+
+# pipeline.media search thumbnails (the chosen files are on record in work/<video>/media.json)
+work/*/media/candidates/
+
+# Third-party page saved while extracting the logo (the SVG logo itself is kept)
+brand/source/site.html
+
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# Downloaded logos (SVG) are media too: on record in work/<video>/media.json, re-fetched with pipeline.media (Lula part 2).
+studio/public/**/*.svg
+work/**/review/assets/**/*.svg
+
+# Local memory plugin
+.remember/
+
+# Multi-brand: the active-brand symlink and the files `pipeline.brand use` generates
+/brand
+studio/src/brand/active-assets.ts
+studio/src/brand/active-frames.ts
+.DS_Store
+
+# node_modules may be a symlink
+node_modules

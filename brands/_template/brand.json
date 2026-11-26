@@ -1,0 +1,243 @@
+{
+  "$comment": "Video brand tokens: the single source of truth for the Remotion studio and the Python pipeline. Name, url, tagline, disclaimer, end card and logo are PLACEHOLDERS until the brand-setup skill runs; the colours, fonts and type scale are the original studio's defaults. Pixel values are for the 1080x1920 (9:16) master; other formats scale from `formats`.",
+  "name": "YOUR BRAND",
+  "slug": "_template",
+  "url": "yourbrand.com",
+  "locale": "es",
+  "tagline": "Your tagline.",
+  "disclaimer": "Your legal notice.",
+  "color": {
+    "night": "#050A18",
+    "navy": "#0A1430",
+    "navyRaised": "#111D3F",
+    "ink": "#0F172A",
+    "blue": "#1E56E7",
+    "blueDeep": "#1844B5",
+    "blueBright": "#5B8CFF",
+    "white": "#FFFFFF",
+    "paper": "#F4F6FB",
+    "mist": "#A9B4CC",
+    "slate": "#64748B",
+    "line": "rgba(255,255,255,0.10)",
+    "down": "#FF4D5E",
+    "downDeep": "#B3202F",
+    "up": "#2BD67B",
+    "caution": "#F5B83D"
+  },
+  "colorRoles": {
+    "background": "navy",
+    "backgroundEdge": "night",
+    "text": "white",
+    "textMuted": "mist",
+    "brand": "blue",
+    "brandOnDark": "blueBright",
+    "highlightBox": "blue",
+    "negative": "down",
+    "positive": "up",
+    "threshold": "down"
+  },
+  "font": {
+    "display": "Hanken Grotesk",
+    "mono": "IBM Plex Mono",
+    "weights": {
+      "thin": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 800,
+      "black": 900
+    }
+  },
+  "type": {
+    "$comment": "Sizes in px on a 1080-wide frame (shown ~0.35x on a phone). Legibility tiers in `legibility` (LEG-1): floor 36 px for anything meant to be read; labels 40, data labels 40, card fields 44, body and quotes 56.",
+    "hero": {
+      "size": 480,
+      "weight": 900,
+      "tracking": -0.06,
+      "leading": 0.82
+    },
+    "display": {
+      "size": 168,
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.9
+    },
+    "displayThin": {
+      "size": 120,
+      "weight": 300,
+      "tracking": -0.03,
+      "leading": 1.0
+    },
+    "headline": {
+      "size": 84,
+      "weight": 800,
+      "tracking": -0.025,
+      "leading": 1.02
+    },
+    "body": {
+      "size": 44,
+      "weight": 500,
+      "tracking": -0.005,
+      "leading": 1.3
+    },
+    "label": {
+      "size": 40,
+      "weight": 500,
+      "tracking": 0.18,
+      "font": "mono",
+      "case": "upper"
+    },
+    "data": {
+      "size": 56,
+      "weight": 500,
+      "tracking": -0.01,
+      "font": "mono"
+    }
+  },
+  "legibility": {
+    "$comment": "LEG-1 tiers, raised 2026-10-18 after the user found 26–34 px text too small on a phone (L-040). pipeline.lint_text reads `floor`.",
+    "floor": 36,
+    "label": 40,
+    "data": 40,
+    "field": 44,
+    "body": 56
+  },
+  "captions": {
+    "font": "display",
+    "size": 68,
+    "weight": 800,
+    "tracking": -0.02,
+    "maxWords": 4,
+    "maxLines": 2,
+    "color": "white",
+    "activeWord": {
+      "box": "blue",
+      "text": "white",
+      "radius": 10,
+      "padX": 14
+    },
+    "numbers": "blueBright",
+    "negativeNumbers": "down",
+    "shadow": "0 6px 24px rgba(5,10,24,0.55)",
+    "centerY": 1310,
+    "hideWhenOnScreenTextMatches": true
+  },
+  "motion": {
+    "fps": 30,
+    "easing": {
+      "out": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "inOut": [
+        0.65,
+        0,
+        0.35,
+        1
+      ],
+      "in": [
+        0.7,
+        0,
+        0.84,
+        0
+      ],
+      "settle": [
+        0.22,
+        1.2,
+        0.36,
+        1
+      ]
+    },
+    "spring": {
+      "snap": {
+        "damping": 18,
+        "stiffness": 180,
+        "mass": 0.9
+      },
+      "soft": {
+        "damping": 26,
+        "stiffness": 90,
+        "mass": 1
+      },
+      "heavy": {
+        "damping": 14,
+        "stiffness": 120,
+        "mass": 1.6
+      }
+    },
+    "durationFrames": {
+      "micro": 6,
+      "standard": 12,
+      "emphasis": 18,
+      "scene": 24,
+      "holdBeforeReveal": 9
+    },
+    "staggerFrames": 2
+  },
+  "formats": {
+    "reel": {
+      "width": 1080,
+      "height": 1920,
+      "safe": {
+        "top": 230,
+        "bottom": 440,
+        "left": 64,
+        "right": 150
+      }
+    },
+    "square": {
+      "width": 1080,
+      "height": 1080,
+      "safe": {
+        "top": 64,
+        "bottom": 64,
+        "left": 64,
+        "right": 64
+      }
+    },
+    "landscape": {
+      "width": 1920,
+      "height": 1080,
+      "safe": {
+        "top": 64,
+        "bottom": 96,
+        "left": 96,
+        "right": 96
+      }
+    }
+  },
+  "numberFormat": {
+    "decimal": ",",
+    "thousands": ".",
+    "percent": "15%",
+    "currencyWords": "36.600 millones de dólares",
+    "rules": [
+      "Coma decimal y punto de miles: 9,6% · 36.600 millones.",
+      "Escribe 'millones' y 'billones' completos en pantalla; nunca M, MM ni B.",
+      "'Billón' es 10^12 (escala larga): 8,5 billones = 8,5 trillion en inglés.",
+      "Negativos con signo menos real (−15%) y en rojo; positivos en verde solo si suben.",
+      "Las cifras siempre se renderizan con código, nunca con un modelo generativo."
+    ]
+  },
+  "logo": {
+    "white": "brand/logo/logo-white.svg",
+    "color": "brand/logo/logo-color.svg",
+    "iconWhite": "brand/logo/icon-white.svg",
+    "iconColor": "brand/logo/icon-color.svg",
+    "clearspace": "Set by brand-setup from the logo's own guidelines",
+    "minWidthPx": 260
+  },
+  "endCard": {
+    "$comment": "The end card's copy (components/Ending.tsx, CD-19): a thin set-up line, the payoff in the brand box, an optional bold close, an optional brand line above the URL. brand-setup writes it.",
+    "setup": "Your call to action",
+    "payoff": "YOUR PAYOFF",
+    "close": "",
+    "line": ""
+  },
+  "voice": {
+    "$comment": "Narrator for this brand: a key of pipeline/voices.py VOICES, chosen by ear in brand-setup step 7.",
+    "default": "faraon",
+    "musicMood": ""
+  }
+}
